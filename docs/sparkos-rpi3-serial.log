@@ -1,0 +1,45 @@
+                                                                                                                                                             
+SparkOS V2 [rpi3]                                                                                                                                            
+                 vectors ok                                                                                                                                  
+                           EL=1                                                                                                                              
+                               cntfrq=19200000                                                                                                               
+                                              svc test skipped on rpi3                                                                                       
+                                                                      timer ok                                                                               
+                                                                              al                                                                             
+loc pages at 626688                                                                                                                                          
+                   S0 done                                                                                                                                   
+                          SparkOS V2                                                                                                                         
+                                                                                                                                                             
+                                    SparkOS-Neuro-Symbolic                                                                                                   
+                                                          NS GRID reached=1 step                                                                             
+s=7 cells=6 open=4 closed=2 hyp=2 methods=0 retired=0                                                                                                        
+                                                     NS JUDGE A=2 U=6 GAP=6 CLOS                                                                             
+ED=2 REW=4                                                                                                                                                   
+          V2 JUDGE A=3 N=0 U=8 GAP=8 CLOSED=3                                                                                                                
+                                             S4-X REAFF=1 REFUSED=1 CYCLE=1 C=1                                                                              
+W=1 D=45,30 PRED=1/1 P1=1 P2=0                                                                                                                               
+                              V2 LOOP ticks=8 reads=8 units=8 gaps=0 ACT=2                                                                                   
+                                                                          V2 VAR                                                                             
+ cluster=6 box=96,120 P2=4 P=1011 SPOR=1 EXP=1                                                                                                               
+                                              V2 VALUE score=5 pick=1 first=1                                                                                
+                                                                             V2                                                                              
+IDENT KEQ=1 KNE=0 IEQ=1 INE=0 CONFLICT=1                                                                                                                     
+                                        V2 DECIDE 1,3,2,2                                                                                                    
+                                                         V2 MERGE comps=3 after_                                                                             
+neg=4 REF latest=2 stale=1 EXPLORE next=0,1,2                                                                                                                
+                                             V2 CONFLICT hit=1 comps=4                                                                                       
+                                                                      V2 METHODS                                                                             
+ avail=2/3                                                                                                                                                   
+          V2 done                                                                                                                                            
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             
+                                                                                                                                                             

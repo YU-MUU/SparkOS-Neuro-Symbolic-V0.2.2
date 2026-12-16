@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SparkOS-Neuro-Symbolic: a bare-metal V4-Neuro-Symbolic seam"
+abstract: >-
+  A bare-metal AArch64 demonstration of the symbolic-first seam: the symbolic
+  layer moves to close an adjacent open gap; otherwise an integer linear
+  proposer selects an action, recorded as a hypothesis; V4 judges every
+  observation and the gap-closing reward remains symbolic.
+authors:
+  - family-names: Gu
+    given-names: Wenkun
+    email: 3657523131@qq.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/YU-MUU/Spark-V4-Neuro-Symbolic"
+license: AGPL-3.0-or-later
+type: software
+version: "0.2.2"
+date-released: "2026-12-08"
